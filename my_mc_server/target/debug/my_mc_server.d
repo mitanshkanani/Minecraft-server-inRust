@@ -1,0 +1,1 @@
+C:\Users\Mitansh\ Kanani\Desktop\language\rustc\Minecraft-server-inRust\my_mc_server\target\debug\my_mc_server.exe: C:\Users\Mitansh\ Kanani\Desktop\language\rustc\Minecraft-server-inRust\my_mc_server\src\main.rs
